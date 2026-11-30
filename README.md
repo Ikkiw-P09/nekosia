@@ -1,0 +1,82 @@
+# Nekosia
+
+> **Nekosia:** An end-to-end simulated national platform combining private network infrastructure, interactive transit maps, and public digital services.
+
+---
+
+## 📖 About This Project
+**Nekosia** is a fictional country originally created as part of the worldbuilding for my chat-style novel on ReadAwrite: *"คุณนายอกหัก กับคุณหญิงขี้ซึน (Heartbroken Boy & Tsundere Lady)"*. The story draws partially from my own life experiences, and I created Nekosia to add depth, culture, and realism to the narrative.
+
+---
+
+## 💡 Motivation: Why I Built Nekosia
+To be honest, I have always dreamed of designing an ideal version of a country where people live happily with a healthy economy — for instance, where **1–3 Wine** (Nekosia's currency, roughly **$0.70–$2.09 USD**) is enough to buy a full meal box.
+
+I previously brought Nekosia's lore into my Minecraft server (currently offline due to internal issues). One day, I asked myself: *"What if I could make Nekosia feel even more real — by giving it its own actual country-code Top-Level Domain (`.ns`) and private national internet?"* That question sparked this entire engineering project.
+
+---
+
+## 🛠️ How It Became Real
+I started by researching whether a custom ccTLD could be built independently, using AI as a research assistant to accelerate my learning. I discovered it was possible by combining a **VPN, Private DNS, and Web Server**.
+
+From there, I set up and configured the infrastructure from scratch:
+* **OS & Virtualization:** Deployed an **Ubuntu Server** virtual machine.
+* **Private DNS:** Installed **AdGuard Home** to resolve the custom `.ns` ccTLD inside the network.
+* **Web & Routing Engine:** Configured **Caddy** to serve websites and dynamically route subdomains.
+* **Secure Access:** Set up **WireGuard** to build **Nekosia VPN**, allowing encrypted access from anywhere.
+
+### 📌 Current Status *(Updated: 30 Nov 2026)*
+* The custom `.ns` intranet infrastructure is up and running — accessible directly from both my **PC** and **mobile phone**.
+
+---
+
+## 🏗️ Project Structure & Architecture
+
+All project site files are organized inside `~/sites`:
+
+### 1. Directory & Dynamic Subdomain Convention
+```text
+~/sites/
+├── yoursites.ns/                 --> http://yoursites.ns
+│   ├── index.html
+│   ├── about/                    --> http://yoursites.ns/about/ (Sub-directory)
+│   └── sub_X952SUBDOMAIN/        --> http://sub.yoursites.ns (Auto Subdomain)
+└── yoursites.xx.ns/              --> http://yoursites.xx.ns
+```
+* Simply create a folder named after any `.ns` domain inside `~/sites/` and Caddy serves it automatically.
+* Add `_X952SUBDOMAIN` to the end of a nested folder name, and Caddy automatically resolves it as a **subdomain** (while blocking direct path access to `_X952SUBDOMAIN` from the parent domain).
+* Regular folders inside a domain folder behave as standard URL paths/sub-directories.
+
+### 2. Network & Request Flow
+```mermaid
+flowchart LR
+    A["Client Device (PC / Mobile)"] <-->|"Nekosia VPN (WireGuard via nekosia.ikkiwp09.com)"| B["Ubuntu Server VM"]
+    B <-->|"DNS Resolution (*.ns)"| C["AdGuard Home DNS"]
+    B <-->|"HTTP / Reverse Proxy"| D["Caddy Web Server"]
+    D --> E["Static Sites & Web Apps"]
+```
+
+---
+
+## 📸 Project Preview
+
+<p align="center">
+  <img width="300" alt="F3D4EA7A-2A4F-4B67-81C1-61E8E55591B2" src="https://github.com/user-attachments/assets/8d486df9-10ca-4c7e-8a6a-08126404205d" />
+</p>
+
+*Sample of the **Train Timetable System**, displaying route **CNE21** from **Nashya Central Station (Neko City)** to **Nuer Mek Station (Netraneko)**.*
+
+---
+
+## 🎓 Note for Reviewers
+This project is part of my **university admission portfolio**, representing both my creative worldbuilding passion and my hands-on journey into Linux administration, networking, and system architecture. Thank you sincerely for taking the time to explore Nekosia and read through my project!
+
+---
+
+## 🔗 Links & Contact
+* **Homepage:** [nekosia.ikkiwp09.com](https://nekosia.ikkiwp09.com)
+* **Join Nekosia:** *Not publicly available yet*
+* **Discord:** *Not available*
+* **License:** Dual-licensed under **MIT License** (Code & Configurations) & **CC BY-NC 4.0** (Worldbuilding Content & Assets)
+* **Show Support:** Send a message to `givesupport@ikkiwp09.com`
+* **Contact (Work & Inquiries):** `contact@ikkiwp09.com`
