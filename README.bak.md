@@ -42,9 +42,9 @@ User PC <---> Nekosia VPN (powered by Wireguard via nekosia.ikkiwp09.com, yes it
 this project is for my university admission, i think other wont look to this project too much so if u read until this line, thanks for ur time to read my project, i want u just to only look and take ur little time to read my project, thanks a lot for ur time.
 
 # Links
-Homepage : https://nekosia.ikkiwp09.com
-Join Nekosia : not available
-Discord : not available
-License : MIT License & CC BY-NC 4.0
-Support : give ur support as text at givesupport@ikkiwp09.com
+Homepage : https://nekosia.ikkiwp09.com <br>
+Join Nekosia : not available <br>
+Discord : not available <br>
+License : MIT License & CC BY-NC 4.0 <br>
+Support : give ur support as text at givesupport@ikkiwp09.com <br>
 Contact : contact me at contact@ikkiwp09.com (for support and work only)
