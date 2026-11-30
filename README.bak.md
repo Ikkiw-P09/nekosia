@@ -35,7 +35,7 @@ and u can put folder with normal name to make it be sub-directory of ur sites
 User PC <---> Nekosia VPN (powered by Wireguard via nekosia.ikkiwp09.com, yes its same with homepage of Nekosia) <---> Adguard DNS <---> Caddy (Web & Proxy Server)
 
 # Project Images
-<img width="750" height="1624" alt="F3D4EA7A-2A4F-4B67-81C1-61E8E55591B2" src="https://github.com/user-attachments/assets/8d486df9-10ca-4c7e-8a6a-08126404205d" />
+<img width="250" alt="F3D4EA7A-2A4F-4B67-81C1-61E8E55591B2" src="https://github.com/user-attachments/assets/8d486df9-10ca-4c7e-8a6a-08126404205d" />
 this is sample of Train Timetable System that displaying CNE21 from Nashya Central Station (Neko City) to Nuer Mek Station (Netraneko)
 
 # Last thing i will tell u
