@@ -36,7 +36,7 @@ User PC <---> Nekosia VPN (powered by Wireguard via nekosia.ikkiwp09.com, yes it
 
 # Project Images
 <img width="250" alt="F3D4EA7A-2A4F-4B67-81C1-61E8E55591B2" src="https://github.com/user-attachments/assets/8d486df9-10ca-4c7e-8a6a-08126404205d" />
-this is sample of Train Timetable System that displaying CNE21 from Nashya Central Station (Neko City) to Nuer Mek Station (Netraneko)
+<br>this is sample of Train Timetable System that displaying CNE21 from Nashya Central Station (Neko City) to Nuer Mek Station (Netraneko)
 
 # Last thing i will tell u
 this project is for my university admission, i think other wont look to this project too much so if u read until this line, thanks for ur time to read my project, i want u just to only look and take ur little time to read my project, thanks a lot for ur time.
