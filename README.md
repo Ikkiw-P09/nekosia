@@ -61,7 +61,8 @@ flowchart LR
 ## 📸 Project Preview
 
 <p align="center">
-  <img width="300" alt="F3D4EA7A-2A4F-4B67-81C1-61E8E55591B2" src="https://github.com/user-attachments/assets/8d486df9-10ca-4c7e-8a6a-08126404205d" />
+  <img width="300" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/>
+" />
 </p>
 
 *Sample of the **Train Timetable System**, displaying route **CNE21** from **Nashya Central Station (Neko City)** to **Nuer Mek Station (Netraneko)**.*
