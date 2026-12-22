@@ -73,7 +73,7 @@ flowchart LR
   <img width="620" alt="iMac 2020 running via reims-cli on CachyOS" src="https://github.com/user-attachments/assets/b01d366e-74c7-4ad6-af24-8e5870b98f4d"/>
   <br>
   <strong>iMac 2020</strong><br>
-  <sub>Running via <code>reims-cli</code> on CachyOS</sub>
+  <sub>macOS 26.7.4 — Running iPhone Simulator via <code>reims-cli</code> on CachyOS</sub>
 </p>
 
 <p>
