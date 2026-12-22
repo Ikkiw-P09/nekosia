@@ -60,19 +60,27 @@ flowchart LR
 
 ## 📸 Project Preview
 
+<div align="center">
+
 | Light Mode (Physical Device) | Dark Mode (iPhone Simulator) |
 | :---: | :---: |
-| <img width="260" alt="iPhone XR - iOS 18.7.11" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/> | <img width="260" alt="iPhone 17 Pro Max - iOS 26.5" src="https://github.com/user-attachments/assets/929fda2f-9726-425c-8283-48068a28af61"/> |
+| <img width="280" alt="iPhone XR - iOS 18.7.11" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/> | <img width="280" alt="iPhone 17 Pro Max - iOS 26.5" src="https://github.com/user-attachments/assets/929fda2f-9726-425c-8283-48068a28af61"/> |
 | **iPhone XR** (Physical Device)<br><sub>iOS 18.7.11</sub> | **iPhone 17 Pro Max** (iPhone Simulator)<br><sub>iOS 26.5</sub> |
 
-<p align="center">
+<br>
+
+<p>
   <img width="620" alt="iMac 2020 running via reims-cli on CachyOS" src="https://github.com/user-attachments/assets/b01d366e-74c7-4ad6-af24-8e5870b98f4d"/>
   <br>
   <strong>iMac 2020</strong><br>
   <sub>Running via <code>reims-cli</code> on CachyOS</sub>
 </p>
 
-*Sample of the **Train Timetable System** (`timetable.railway.go.ns`), displaying route **CNE21** from **Nashya Central Station (Neko City)** to **Nuer Mek Station (Netraneko)**.*
+<p>
+  <em>Sample of the <strong>Train Timetable System</strong> (<code>timetable.railway.go.ns</code>), displaying route <strong>CNE21</strong> from <strong>Nashya Central Station (Neko City)</strong> to <strong>Nuer Mek Station (Netraneko)</strong>.</em>
+</p>
+
+</div>
 
 ---
 
