@@ -64,13 +64,14 @@ flowchart LR
 
 | Light Mode (Physical Device) | Dark Mode (iPhone Simulator) |
 | :---: | :---: |
-| <img width="280" alt="iPhone XR - iOS 18.7.11" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/> | <img width="280" alt="iPhone 17 Pro Max - iOS 26.5" src="https://github.com/user-attachments/assets/929fda2f-9726-425c-8283-48068a28af61"/> |
+| <img width="280" alt="iPhone XR - iOS 18.7.11" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/> | <img width="280" alt="iPhone 17 Pro Max - iOS 26.5" src="https://github.com/user-attachments/assets/0576ca44-2944-486e-98be-a395f6d8264c"/> |
 | **iPhone XR** (Physical Device)<br><sub>iOS 18.7.11</sub> | **iPhone 17 Pro Max** (iPhone Simulator)<br><sub>iOS 26.5</sub> |
 
 <br>
 
 <p>
-  <img width="620" alt="iMac 2020 running via reims-cli on CachyOS" src="https://github.com/user-attachments/assets/b01d366e-74c7-4ad6-af24-8e5870b98f4d"/>
+  <img width="620" alt="iMac 2020 running via reims-cli on CachyOS" src="https://github.com/user-attachments/assets/d3cf7984-7375-4614-814a-118f0cd80173"/>
+
   <br>
   <strong>iMac 2020</strong><br>
   <sub>macOS 26.7.4 — Running iPhone Simulator via <code>reims-cli</code> on CachyOS</sub>
