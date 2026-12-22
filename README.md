@@ -25,8 +25,8 @@ From there, I set up and configured the infrastructure from scratch:
 * **Web & Routing Engine:** Configured **Caddy** to serve websites and dynamically route subdomains.
 * **Secure Access:** Set up **WireGuard** to build **Nekosia VPN**, allowing encrypted access from anywhere.
 
-### 📌 Current Status *(Updated: 30 Nov 2026)*
-* The custom `.ns` intranet infrastructure is up and running — accessible directly from both my **PC** and **mobile phone**.
+### 📌 Current Status *(Updated: 22 Dec 2026)*
+* The custom `.ns` intranet infrastructure is up and running — accessible directly from both my **PC** , **mobile phone** and **iPhone Simulator**.
 
 ---
 
@@ -60,8 +60,16 @@ flowchart LR
 
 ## 📸 Project Preview
 
-<p align="center">
+<p align="left">
   <img width="300" src="https://github.com/user-attachments/assets/ce5d4be9-e3e4-4114-85c5-2ba3641dc4f7"/>
+</p>
+
+<p align="center">
+  <img width="300" src="https://github.com/user-attachments/assets/b01d366e-74c7-4ad6-af24-8e5870b98f4d"/>
+</p>
+
+<p align="right">
+  <img width="300" src="https://github.com/user-attachments/assets/929fda2f-9726-425c-8283-48068a28af61"/>
 </p>
 
 *Sample of the **Train Timetable System**, displaying route **CNE21** from **Nashya Central Station (Neko City)** to **Nuer Mek Station (Netraneko)**.*
